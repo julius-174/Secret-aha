@@ -35,17 +35,17 @@ const CONFIG = {
 
     // the scrapbook page: 7 photos, each with a short floating note
     scrapbook: [
-      { photo: 'assets/images/orange.jpeg', note: 'Literally my favouritest picture of u' },
-      { photo: 'assets/images/boink.jpeg', note: 'so so so so suspicious wow' },
-      { photo: 'assets/images/no glasses.jpeg', note: 'almost as pretty as I am without glasses aha' },
-      { photo: 'assets/images/p5.jpeg', note: 'Same eye area as me here' },
-      { photo: 'assets/images/p2.jpeg', note: '100% drunk' },
-      { photo: 'assets/images/p3.jpeg', note: '100% high' },
-      { photo: 'assets/images/p4.jpeg', note: 'just drunk and high' },
+      { photo: 'orange.jpeg', note: 'Literally my favouritest picture of u' },
+      { photo: 'boink.jpeg', note: 'so so so so suspicious wow' },
+      { photo: 'no glasses.jpeg', note: 'almost as pretty as I am without glasses aha' },
+      { photo: 'p5.jpeg', note: 'Same eye area as me here' },
+      { photo: 'p2.jpeg', note: '100% drunk' },
+      { photo: 'p3.jpeg', note: '100% high' },
+      { photo: 'p4.jpeg', note: 'just drunk and high' },
     ],
 
     // the full-screen picture page
-    fullScreenPhoto: 'assets/images/fullscreen.png',
+    fullScreenPhoto: 'fullscreen.png',
   },
 
   // ---- the big note on the last page (press Enter for a new line) ----
@@ -60,10 +60,10 @@ Samarth`,
   // the flashbang page has no music on purpose
   music: {
     landing:    'unkimehfil.mp3',
-    scrapbook:  'assets/music/kyon.mp3',
-    fullscreen: 'assets/music/ikkudi.mp3',
-    choice:     'assets/music/lost.mp3',
-    note:       'assets/music/rakhlo.mp3',
+    scrapbook:  'kyon.mp3',
+    fullscreen: 'ikkudi.mp3',
+    choice:     'lost.mp3',
+    note:       'rakhlo.mp3',
   },
   musicVolume: 0.6,   // 0 = silent, 1 = full
 
