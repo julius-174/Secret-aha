@@ -59,7 +59,7 @@ Samarth`,
   // ---- music for each page (loops forever, fades between pages) ----
   // the flashbang page has no music on purpose
   music: {
-    landing:    'assets/music/unkimehfil.mp3',
+    landing:    'unkimehfil.mp3',
     scrapbook:  'assets/music/kyon.mp3',
     fullscreen: 'assets/music/ikkudi.mp3',
     choice:     'assets/music/lost.mp3',
