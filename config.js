@@ -31,7 +31,7 @@ const CONFIG = {
   // ---- photos ----
   images: {
     // the small picture the flashbang comes out of
-    flashbangPhoto: 'assets/images/hehehaha.jpeg',
+    flashbangPhoto: 'hehehaha.jpeg',
 
     // the scrapbook page: 7 photos, each with a short floating note
     scrapbook: [
